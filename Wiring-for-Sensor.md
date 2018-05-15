@@ -1,4 +1,4 @@
-BIG Wiring:
+BIG Wiring on Washers from Toolholder:
 
 ```
 A --- B         A (+24VCC):    EMPTY
@@ -6,7 +6,9 @@ A --- B         A (+24VCC):    EMPTY
    C            C (GROUND):    EMPTY or GROUND for Sensor
 ```
 
-Small Wiring:
+***
+
+Small Wiring on pogo pins from Toolholder:
 ```
 1               GROUND (normal ground of board)
 2               EMPTY
