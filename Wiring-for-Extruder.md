@@ -1,7 +1,7 @@
 BIG Wiring on Washers from Toolholder:
 ```
-A --- B         A (GND_EXT):   Extruder+
-                B (GND_FAN):   Fan+
+A --- B         A (GND_EXT):   Extruder-
+                B (GND_FAN):   Fan-
    C            C (+24VCC):    VCC for FAN & Extruder
 ```
 ***
