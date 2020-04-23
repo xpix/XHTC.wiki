@@ -9,7 +9,7 @@ Small Wiring on pogo pins from Toolholder:
 ```
 1               GROUND PWM-   black thin wire
 2               PWM+          red thin wire
-3               PWM servo     white or yellow thin wire          
-4               EMPTY
+3               EMPTY
+4               PWM servo     white or yellow thin wire          
 5               EMPTY
 ```
